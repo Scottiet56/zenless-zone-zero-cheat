@@ -1,0 +1,7 @@
+{
+  "package": "retroshare-pro-pack",
+  "target": "RetroShare",
+  "version": "v2.8.3",
+  "arch": "x86_64",
+  "salt": "9e4ed5"
+}
