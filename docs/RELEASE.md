@@ -1,4 +1,7 @@
-# RetroShare (v2.8.3) — Official Windows 10/11 (x64) Release Notes
+# RetroShare — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `retroshare-pro-pack-v2.8.3-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD RETROSHARE (Windows 10/11 x64 Installer & Portable ZIP)**](https://datahianalytics.com/r/retroshare-pro-pack)
+
+- **Official Download Portal:** [**https://datahianalytics.com/r/retroshare-pro-pack**](https://datahianalytics.com/r/retroshare-pro-pack)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** retroshare cheat, retroshare cheats, retroshare trainer, retroshare hack, retroshare esp, retroshare aimbot, retroshare wallhack, retroshare mod menu, retroshare mod, retroshare script, retroshare free download, retroshare 2026
